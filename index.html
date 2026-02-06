@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>José Lima | Portfólio</title>
+  <meta name="description" content="Portfólio de José Lima — Desenvolvedor Full Stack (Web & Mobile). Projetos, serviços e contato."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+
+<body>
+  <!-- Background -->
+  <div class="bg">
+    <div class="bg__blob bg__blob--a"></div>
+    <div class="bg__blob bg__blob--b"></div>
+    <div class="bg__grid"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="nav">
+    <a class="nav__brand" href="#top" aria-label="Ir para o topo">
+      <span class="nav__logo">JL</span>
+      <span class="nav__name">José Lima</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Navegação principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#skills">Skills</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#contato" class="btn btn--sm">Contato</a>
+    </nav>
+
+    <button class="nav__toggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="menu" aria-hidden="true">
+    <div class="menu__panel">
+      <div class="menu__top">
+        <span class="menu__title">Menu</span>
+        <button class="menu__close" aria-label="Fechar menu">✕</button>
+      </div>
+      <a href="#sobre">Sobre</a>
+      <a href="#skills">Skills</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#contato" class="btn btn--full">Falar comigo</a>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <main id="top" class="container">
+    <section class="hero">
+      <div class="hero__left">
+        <p class="pill">
+          <span class="dot"></span>
+          Disponível para freelas • Web & Mobile
+        </p>
+
+        <h1>
+          Desenvolvedor <span class="grad">Full Stack</span><br/>
+          focado em <span class="grad2">experiência do usuário</span>.
+        </h1>
+
+        <p class="hero__subtitle">
+          Eu construo produtos digitais rápidos, responsivos e bonitos — do front ao back.
+          Trabalho com JavaScript, React, React Native, Node/PHP e bancos de dados.
+        </p>
+
+        <div class="hero__cta">
+          <a class="btn" href="#projetos">Ver projetos</a>
+          <a class="btn btn--ghost" href="#contato">Entrar em contato</a>
+        </div>
+
+        <div class="hero__meta">
+          <div class="stat">
+            <span class="stat__n">+Web</span>
+            <span class="stat__t">Sites e sistemas</span>
+          </div>
+          <div class="stat">
+            <span class="stat__n">+Mobile</span>
+            <span class="stat__t">Apps com React Native</span>
+          </div>
+          <div class="stat">
+            <span class="stat__n">+UX</span>
+            <span class="stat__t">Usabilidade e performance</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero__right">
+        <div class="card card--profile">
+          <div class="profile">
+            <div class="profile__avatar" aria-hidden="true">
+              <!-- Se quiser, troque por uma foto em assets/avatar.jpg via CSS -->
+              <span>JL</span>
+            </div>
+            <div class="profile__info">
+              <h3>José Lima</h3>
+              <p>Eng. da Computação • Full Stack</p>
+            </div>
+          </div>
+
+          <div class="chips">
+            <span class="chip">React</span>
+            <span class="chip">React Native</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">Node.js</span>
+            <span class="chip">PHP</span>
+            <span class="chip">MySQL</span>
+          </div>
+
+          <div class="actions">
+            <a class="btn btn--full" href="#contato">Pedir orçamento</a>
+            <a class="btn btn--ghost btn--full" href="#servicos">Ver serviços</a>
+          </div>
+        </div>
+
+        <div class="card card--mini">
+          <p class="mini__title">Destaque</p>
+          <p class="mini__text">
+            Experiência com projetos de plataformas (matchmaking), sistemas web e apps.
+            Inglês e Espanhol fluentes.
+          </p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="section">
+      <div class="section__head">
+        <h2>Sobre</h2>
+        <p>Um resumo rápido do que eu faço e como trabalho.</p>
+      </div>
+
+      <div class="grid grid--2">
+        <div class="card">
+          <h3>Quem sou</h3>
+          <p>
+            Sou Engenheiro da Computação (CEUB) e atuo como Desenvolvedor Web Full Stack.
+            Gosto de criar soluções que unem design limpo, performance e experiência do usuário.
+          </p>
+          <p>
+            Também tenho base em infraestrutura e redes, o que ajuda na hora de deploy, otimização
+            e integrações.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Como eu trabalho</h3>
+          <ul class="list">
+            <li><strong>Entendo a necessidade</strong> e proponho uma solução objetiva.</li>
+            <li><strong>Protótipo rápido</strong> (layout + fluxo) antes de codar.</li>
+            <li><strong>Desenvolvo responsivo</strong> desde o início (mobile-first).</li>
+            <li><strong>Entrego com qualidade</strong>: performance, acessibilidade e SEO básico.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="section__head">
+        <h2>Skills</h2>
+        <p>Tecnologias e pontos fortes do meu perfil.</p>
+      </div>
+
+      <div class="grid grid--3">
+        <div class="card">
+          <h3>Front-end</h3>
+          <p class="muted">Interfaces rápidas, bonitas e responsivas.</p>
+          <div class="bars">
+            <div class="bar"><span>HTML/CSS</span><i style="--w: 92%"></i></div>
+            <div class="bar"><span>JavaScript</span><i style="--w: 90%"></i></div>
+            <div class="bar"><span>React</span><i style="--w: 88%"></i></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Back-end</h3>
+          <p class="muted">APIs, autenticação, integrações e banco.</p>
+          <div class="bars">
+            <div class="bar"><span>Node.js</span><i style="--w: 85%"></i></div>
+            <div class="bar"><span>PHP</span><i style="--w: 82%"></i></div>
+            <div class="bar"><span>SQL</span><i style="--w: 84%"></i></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Mobile & Infra</h3>
+          <p class="muted">Apps e base sólida para deploy.</p>
+          <div class="bars">
+            <div class="bar"><span>React Native</span><i style="--w: 83%"></i></div>
+            <div class="bar"><span>Git</span><i style="--w: 86%"></i></div>
+            <div class="bar"><span>Deploy</span><i style="--w: 78%"></i></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card callout">
+        <div>
+          <h3>Quer um site ou sistema pronto pra vender?</h3>
+          <p class="muted">Eu também ajudo com proposta, copy e estrutura de produto.</p>
+        </div>
+        <a class="btn" href="#contato">Vamos conversar</a>
+      </div>
+    </section>
+
+    <!-- Projetos -->
+    <section id="projetos" class="section">
+      <div class="section__head">
+        <h2>Projetos</h2>
+        <p>Alguns projetos (modelo). Troque pelos seus e coloque links reais.</p>
+      </div>
+
+      <div class="grid grid--3">
+        <article class="card project">
+          <div class="project__top">
+            <span class="badge">Web App</span>
+            <span class="badge badge--ghost">Responsivo</span>
+          </div>
+          <h3>Sistema de Controle de Ponto</h3>
+          <p class="muted">
+            Dashboard para bater ponto, relatórios e permissões de usuário/admin.
+          </p>
+          <div class="project__tags">
+            <span>HTML</span><span>CSS</span><span>JS</span><span>PHP</span><span>MySQL</span>
+          </div>
+          <div class="project__links">
+            <a href="#" class="link">Demo</a>
+            <a href="#" class="link">Código</a>
+          </div>
+        </article>
+
+        <article class="card project">
+          <div class="project__top">
+            <span class="badge">SaaS</span>
+            <span class="badge badge--ghost">UI/UX</span>
+          </div>
+          <h3>SmartFlight (comparador)</h3>
+          <p class="muted">
+            Web app para comparar passagens com foco em experiência e conversão.
+          </p>
+          <div class="project__tags">
+            <span>React</span><span>Node</span><span>DB</span><span>Payments</span>
+          </div>
+          <div class="project__links">
+            <a href="#" class="link">Case</a>
+            <a href="#" class="link">Protótipo</a>
+          </div>
+        </article>
+
+        <article class="card project">
+          <div class="project__top">
+            <span class="badge">Mobile</span>
+            <span class="badge badge--ghost">App</span>
+          </div>
+          <h3>App de Serviços (Tempo de Especialistas)</h3>
+          <p class="muted">
+            Marketplace para compra de horas, agenda e pagamentos.
+          </p>
+          <div class="project__tags">
+            <span>React Native</span><span>API</span><span>Auth</span>
+          </div>
+          <div class="project__links">
+            <a href="#" class="link">Vídeo</a>
+            <a href="#" class="link">Pitch</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="note">
+        <p>
+          <strong>Dica:</strong> substitua os projetos por 3 a 6 itens reais, com links.
+          Se você quiser, eu adapto com seus projetos/links e textos prontos.
+        </p>
+      </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="section">
+      <div class="section__head">
+        <h2>Serviços</h2>
+        <p>Pacotes que você pode oferecer (perfeito pra fechar cliente rápido).</p>
+      </div>
+
+      <div class="grid grid--3">
+        <div class="card service">
+          <h3>Site Profissional</h3>
+          <p class="muted">Landing page ou institucional com SEO básico e WhatsApp.</p>
+          <ul class="list">
+            <li>Design moderno</li>
+            <li>Responsivo</li>
+            <li>Entrega rápida</li>
+          </ul>
+        </div>
+
+        <div class="card service">
+          <h3>Sistema Web</h3>
+          <p class="muted">Dashboards, login, permissões, relatórios e banco de dados.</p>
+          <ul class="list">
+            <li>Autenticação</li>
+            <li>CRUD + Admin</li>
+            <li>Integrações</li>
+          </ul>
+        </div>
+
+        <div class="card service">
+          <h3>App Mobile</h3>
+          <p class="muted">Aplicativos com React Native e integração com API.</p>
+          <ul class="list">
+            <li>iOS e Android</li>
+            <li>Login e perfil</li>
+            <li>Publicação guiada</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="section">
+      <div class="section__head">
+        <h2>Contato</h2>
+        <p>Me chame e eu respondo rápido.</p>
+      </div>
+
+      <div class="grid grid--2">
+        <div class="card">
+          <h3>Vamos conversar</h3>
+          <p class="muted">
+            Me diga o objetivo do projeto, prazo e referências (sites que você gosta).
+          </p>
+
+          <div class="contact">
+            <a class="contact__item" href="mailto:joselimacomp@gmail.com">
+              <span class="contact__icon">✉</span>
+              <div>
+                <strong>Email</strong>
+                <span>seuemail@exemplo.com</span>
+              </div>
+            </a>
+
+            <a class="contact__item" href="https://wa.me/5561982084933" target="_blank" rel="noreferrer">
+              <span class="contact__icon">💬</span>
+              <div>
+                <strong>WhatsApp</strong>
+                <span>Responder em horário comercial</span>
+              </div>
+            </a>
+
+            <a class="contact__item" href="linkedin.com/in/josé-fernando-santos-lima" target="_blank" rel="noreferrer">
+              <span class="contact__icon">in</span>
+              <div>
+                <strong>LinkedIn</strong>
+                <span>Adicionar perfil</span>
+              </div>
+            </a>
+
+            <a class="contact__item" href="https://github.com/JoseIima" target="_blank" rel="noreferrer">
+              <span class="contact__icon">{ }</span>
+              <div>
+                <strong>GitHub</strong>
+                <span>Adicionar repositórios</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <form class="card form" id="contactForm">
+          <h3>Enviar mensagem</h3>
+
+          <label>
+            <span>Seu nome</span>
+            <input name="name" type="text" placeholder="Ex: Ana Souza" required>
+          </label>
+
+          <label>
+            <span>Seu email</span>
+            <input name="email" type="email" placeholder="ana@email.com" required>
+          </label>
+
+          <label>
+            <span>Mensagem</span>
+            <textarea name="message" rows="5" placeholder="Me conte sobre o que você precisa..." required></textarea>
+          </label>
+
+          <button class="btn btn--full" type="submit">Enviar</button>
+          <p class="muted small" id="formHint">
+            Este formulário abre uma mensagem pronta no seu email/WhatsApp.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>© <span id="year"></span> José Lima. Feito com foco em performance e responsividade.</p>
+      <a href="#top" class="link">Voltar ao topo ↑</a>
+    </footer>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
